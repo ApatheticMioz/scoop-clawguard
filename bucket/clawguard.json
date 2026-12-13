@@ -1,11 +1,11 @@
 {
-    "version": "0.13.0",
+    "version": "0.15.1",
     "description": "Zero-dependency security scanner for AI agent harnesses, MCP servers, and skills",
     "homepage": "https://apatheticmioz.github.io/clawguard/",
     "license": "MIT",
     "notes": "Requires Node.js >= 18 on PATH; installation runs npm install -g on the extracted package, which provides the clawguard and clawguard-mcp commands.",
-    "url": "https://github.com/ApatheticMioz/clawguard/releases/download/v0.13.0/apatheticmioz-clawguard-0.13.0.tgz",
-    "hash": "953367a194b657ed366a688718e4cd33d955b346392614b3052d7afd4447e607",
+    "url": "https://github.com/ApatheticMioz/clawguard/releases/download/v0.15.1/apatheticmioz-clawguard-0.15.1.tgz",
+    "hash": "7dd45930ab22f2e255372b16e10f301fd71c6bf89dc57994445a4c7f006a4a59",
     "pre_install": "npm install -g \"$dir/package\"",
     "checkver": {
         "github": "https://github.com/ApatheticMioz/clawguard"
